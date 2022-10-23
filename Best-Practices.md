@@ -6,4 +6,7 @@ Since software infrastructure changes over time, its best to define specifics fo
 ## Pre-logic validation
 Choosing to apply configuration for an Item to a piece of infrastructure should always start with confirming that the Item contains the appropriate Attribute(s).  **DO NOT ASSUME ANYTHING.** For example, a piece of converge logic to apply an integration between a specific Git repo and a specific pipeline tool should only execute if the Item has an Attribute for the Git repo and an Attribute for the pipeline tooling (otherwise no-op).  This enables migration to new infrastructure/tooling with little or no impacts.
 
-## More Coming Soon!
+
+***
+
+**More Coming Soon!**
