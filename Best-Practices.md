@@ -1,4 +1,4 @@
-If its intimidating on how to start your BootOps implementation, take a look at these best practices to help keep your implementation decoupled and prepared for whatever infrastructure changes come your way.
+If you find that starting your BootOps implementation feels a little daunting, take a look at these best practices to help keep your implementation decoupled and prepared for whatever infrastructure changes come your way.
 
 ## Each aspect of infrastructure that the Item affects should have its own Attribute.
 Since software infrastructure changes over time, its best to define specifics for each aspect of infrastructure with its own Attribute.  For example, if your BootOps process is managing the repository and build pipeline configuration for a source code project, define one attribute for your Git repo and a different one for your build pipeline service... even if its the same tool suite.  This enables the ability to move a portion of the infrastructure without affecting a broader set of the process.
