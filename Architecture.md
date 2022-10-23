@@ -1,6 +1,6 @@
 The BootOps Architecture is characterized by a couple key attributes.
 
-## Extensible
+## Extensibility
 Through the SpringBoot Autoconfiguration mechanism, BootOps can be enriched to perform a wide range of capabilities.  That may include new item types, new attributes about items, new policies that apply to the items, and even new services that may operate on the item.
 
 ## Event-driven
