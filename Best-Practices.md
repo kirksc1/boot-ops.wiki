@@ -9,6 +9,9 @@ Choosing to apply configuration for an Item to a piece of infrastructure should 
 ## Publish Item Lifecycle Events
 BootOps offers basic GitOps functionality in terms of defining, validating, and converging an Item through publishing events.  Publishing your own events can be very helpful when coordinating infrastructure for an Item.  For example, if your BootOps process is managing the repository and build pipeline configuration for a source code project, publishing RepositoryCreated (created), RepositoryReadied (configuration applied), or RepositoryArchived (removed) events could be helpful in orchestrating when to do other work (i.e. populate initial project code after created, create/run build pipelines after readied).
 
+## Use Lifecycle Events to Manage Processing Order
+Spring Boot offers the ability to order event listeners through the use of the [Ordered](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/core/Ordered.html) functionality. However, it can make the maintenance of your BootOps more difficult since its less visible (You have to dig into the code). Instead, you should prefer the use of lifecycle events for managing ordering of events.  For example, if logic A needs to executed before logic B, create a new event representing the completion of logic A for which logic B can listen.
+
 ***
 
 **More Coming Soon!**
