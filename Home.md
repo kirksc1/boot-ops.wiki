@@ -1,6 +1,6 @@
 Welcome to the boot-ops wiki!
 
-Not sure whether GitOps... and BootOps are right for you, then checkout some common [[Use cases]].
+Not sure whether GitOps... and BootOps are right for you, then checkout some common [[Use Cases]].
 
 Dig into the design approach for BootOps by taking a look at the [[Architecture]] area.
 
